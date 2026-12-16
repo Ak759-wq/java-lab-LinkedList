@@ -13,7 +13,6 @@ public class Question3DoublyLinkedList {
             this.next = null;
         }
     }
-
     static class DoublyLinkedList {
         Node head;
         Node tail;
