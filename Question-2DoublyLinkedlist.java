@@ -40,12 +40,10 @@ public class Question2DoublyLinkedList {
                 tail = newNode;
                 return;
             }
-
             newNode.prev = tail;
             tail.next = newNode;
             tail = newNode;
         }
-
         void printForward() {
             Node current = head;
             while (current != null) {
