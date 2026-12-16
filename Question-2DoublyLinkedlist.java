@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Question2(DoublyLinkedList) {
+public class Question2DoublyLinkedList {
 
     static class Node {
         int data;
